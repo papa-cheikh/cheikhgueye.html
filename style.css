@@ -1,0 +1,119 @@
+body{
+    background-color: ;
+}
+nav {
+    display: flex;
+    justify-content: space-between; /* Pousse le logo à gauche et le menu à droite */
+    align-items: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    background-color: black;
+    mar
+    
+}
+
+ul {
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin-rigth: 20px;
+    color: black;
+    
+}
+li:hover{
+    color: white;
+    background-color: #007bff;
+}
+nav ul li {
+    margin-left: 20px;
+}
+
+.logo{
+    width: 100px;
+    border-radius: 10%;
+}
+
+header {
+    text-align: center;
+    padding: 100px 20px;
+    background: #fff;
+}
+h1 span { color: #007bff; }
+h2{
+    text-align: center;
+    color: #007bff;
+    text-decoration: underline;
+
+}
+.propos{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    text-align: center;
+    text-decoration: underline;
+    color: #007bff;
+}
+.item{
+    display: flex;
+    margin-bottom: 10px;
+
+}
+.max{
+    width: 200px;
+    background-color: grey;
+    height: 20px;
+    border-radius: 10px;
+}
+.valeur{
+    width: 95%;
+    height: 20px;
+    background-color: red;
+    border-radius: 10px;
+}
+.valeur1{
+    width: 75%;
+    height: 20px;
+    background-color: blue;
+    border-radius: 10px;
+
+}
+.valeur2{
+    width: 80%;
+    height: 20px;
+    background-color: violet;
+    border-radius: 10px;
+}
+
+.contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+}
+
+.contact1{
+    flex-direction: column;
+    background-color:;
+    display: flex;
+    align-items: center;
+}
+
+img{
+    border-radius: 10%;
+
+}
+
+form{
+    color: gray;
+}
+p{
+    text-align: center;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.849);
+    color: white;
+}
